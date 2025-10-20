@@ -1,0 +1,81 @@
+body{
+    margin: 0px;
+    padding:0px;
+    box-sizing: border-box;
+}
+#heading
+{
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(91, 91, 107);
+}
+#prof
+{
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+   
+}
+#prof {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;          /* space between cards */
+  justify-content: center; /* center the cards */
+}
+.s {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid gray; /* thinner border */
+    border-radius: 8px;
+    padding: 10px 15px;      /* smaller padding */
+    margin: 10px 0;
+    background-color: #f9f9f9; /* subtle background */
+    font-size: 14px;          /* smaller text */
+    text-align: center;
+    max-width: 800px;         /* optional: keeps it from stretching too wide */
+}
+
+
+.cards {
+  width: 320px;       /* fixed card width */
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 10px;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+.cards img {
+  width: 100%;
+  height: auto;
+  border-radius: 5px;
+}
+.cards a {
+  display: inline-block;
+  margin-top: 5px;
+  color: blue;
+  text-decoration: none;
+}
+.search
+{
+    margin-top: 20px;
+    margin-left: 65vh;
+  
+    padding-top: 40px;
+    padding-bottom: 50px;
+}
+.search-but
+{
+    width: 200px;
+    height: 25 px;
+    margin-left: 20px;
+}
+.inp
+{
+    width: 400px;
+    font-size: 17px;
+}
